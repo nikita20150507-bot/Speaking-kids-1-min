@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Speaking kids </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spin & Speak — Alma English</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+   <header class="topbar">
+  <div class="topbar-left">
+    <div class="brand">Alma English</div>
+    <a
+      class="materials-btn"
+      href="https://www.teacherspayteachers.com/store/alma-english"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      More materials
+    </a>
+  </div>
+
+  <div class="topbar-text">
+    <h1>Spin & Speak Kids</h1>
+    <p>Timed speaking practice for young learners</p>
+  </div>
+</header>
+
+    <section class="workspace">
+      <section class="panel timer-panel">
+        <div class="panel-heading">
+          <h2>Speaking Timer</h2>
+          <p>Choose the time and start the countdown.</p>
+        </div>
+
+        <div class="time-buttons">
+          <button class="time-btn active" data-minutes="1" type="button">1 min</button>
+          <button class="time-btn" data-minutes="2" type="button">2 min</button>
+          <button class="time-btn" data-minutes="3" type="button">3 min</button>
+          <button class="time-btn" data-minutes="4" type="button">4 min</button>
+          <button class="time-btn" data-minutes="5" type="button">5 min</button>
+        </div>
+
+        <div class="timer-zone">
+          <div class="timer-ring">
+            <svg class="progress-svg" viewBox="0 0 320 320" aria-hidden="true">
+              <circle class="progress-bg" cx="160" cy="160" r="132"></circle>
+              <circle class="progress-bar" id="progressBar" cx="160" cy="160" r="132"></circle>
+            </svg>
+
+            <div class="timer-content">
+              <div class="timer-label">Speaking Time</div>
+              <div class="timer-display" id="timerDisplay">01:00</div>
+              <div class="timer-status" id="timerStatus">Selected time: 1 minute</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timer-controls">
+          <button class="main-btn" id="startBtn" type="button">Start</button>
+          <button class="secondary-btn" id="stopBtn" type="button">Stop</button>
+          <button class="secondary-btn" id="resetBtn" type="button">Reset</button>
+        </div>
+      </section>
+
+      <section class="panel topic-panel">
+        <div class="panel-heading">
+          <h2>Spin for a Topic</h2>
+          <p>Get a topic and speak without stopping.</p>
+        </div>
+
+        <div class="topic-card">
+          <div class="topic-meta">
+            <span class="topic-badge" id="topicBadge">100 topics</span>
+            <span class="topic-mini-label">Your Topic</span>
+          </div>
+
+          <div class="topic-main-box">
+            <div class="topic-text" id="topicText">Press “Spin” to get a topic.</div>
+          </div>
+
+          <div class="info-grid">
+            <div class="info-box">
+              <div class="info-title">Talk about</div>
+              <div class="info-text" id="supportText">
+                opinion, reasons, examples, and your personal experience
+              </div>
+            </div>
+
+            <div class="info-box">
+              <div class="info-title">Follow-up idea</div>
+              <div class="info-text" id="followupText">
+                Give a clear opinion and explain why.
+              </div>
+            </div>
+          </div>
+
+          <div class="helper-box">
+            <div class="helper-title">Speaking Helper</div>
+            <div class="starter-list" id="starterList"></div>
+          </div>
+        </div>
+
+        <div class="spinner-controls">
+          <button class="main-btn" id="spinBtn" type="button">Spin</button>
+          <button class="secondary-btn" id="nextBtn" type="button">Next topic</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
